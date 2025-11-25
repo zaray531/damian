@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es"> <!-- Idioma de la página -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Escala inicial para adaptación a dispositivos -->
+  <title>Damián</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="Img/image.png" type="image/x-png">  <!--Favico -->
+
+
+  <link rel="stylesheet" href="css/style.css">
+
+
+  
+  <!--Importar Iconos de FontAwase-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Importar una Fuentes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Over+the+Rainbow&family=Playfair+Display:wght@700&family=Quicksand:wght@300;400;500;600&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="fondo"></div>
+    <div class="luciernaga"></div>
+    <script>
+       const luciernaga = document.querySelector('.luciernaga');
+
+       document.addEventListener('mousemove', (e) => {
+       luciernaga.style.transform = `translate(${e.clientX - 7.5}px, ${e.clientY - 7.5}px)`;
+       const trail = document.createElement('div');
+    trail.className = 'rastro';
+    trail.style.left = `${e.clientX - 5}px`;
+    trail.style.top = `${e.clientY - 5}px`;
+    document.body.appendChild(trail);
+
+    setTimeout(() => trail.remove(), 600);
+       });
+    </script>
+
+
+    
+    <!-- Agregar después de la etiqueta <header> y antes de <main> -->
+    <nav class="menu-principal">
+        <div class="contenedor-menu">
+            
+            
+            <ul class="navegacion">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#personajes">Personajes</a></li>
+                <li><a href="#frases">Frases</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            
+            <div class="menu-hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+  <header> <!-- Encabezado de la página -->
+        <h1>Damián, un secreto oscuro</h1>
+        <br>
+        <p>Are you ready for the hunt?</p>
+  </header>
+
+    <main> <!-- Contenido principal de la página -->
+
+        <section class="contenido-parrafito" id="inicio">  <!-- Sección de contenido -->
+            <p> La historia sigue a Padme, una chica normal que vive en el pueblo de Asfil. Ella siempre ha sentido una peligrosa curiosidad por su peculiar vecino, Damián, quien parece ocultar algo. Cuando Damián desaparece y luego regresa meses después, la curiosidad de Padme se reaviva. Al seguirlo, descubre un secreto oscuro que Damián y el pueblo de Asfil han estado tratando de esconder, adentrándose en un mundo "donde no existen la moral ni la cordura".
+            </p>
+            <br>
+       
+
+            <button class="btn-principal">Personajes principales</button>
+
+
+            </section>
+
+        
+        <section class="contenido" id="personajes">  <!-- Sección de contenido -->
+           
+            <div class="cards"> <!-- Contenedor de tarjetas -->
+                <div class="card">
+                    <img class="card-imagen" src="https://i.pinimg.com/736x/47/e9/08/47e908f7c75d65c8642804728bfd1f7d.jpg" alt="Poe">
+                    <div class="card-contenido">
+                        <h3>🌹 Poe </h3>
+                        <p> No es el miedo a la sombra, es la sombra misma. Poe Verne es la llama que el alma no apaga,  de mirada que quema y sonrisa que miente, él es la promesa fatal que late en la mente. Es la encarnación del misterio y la intensidad. Combina la elegancia y la oscuridad, siendo una tentación y un peligro que atrae irresistiblemente.
+
+                        </p>
+                        <button class="card-btn" >Ver más</button>
+                    </div>
+                </div>
+
+                <div class="card"> <!-- Contenedor de tarjetas -->
+                    <img class="card-imagen" src="Img/padme.png" alt="Padme">
+                    <div class="card-contenido">
+                        <h3>♠️Padme</h3>
+                        <p>
+                           Es una residente del pueblo de Asfil. Se la describe como una chica "normal" y "buena" en apariencia, pero que en el fondo tiene varios secretos y una peligrosa curiosidad que no puede reprimir, especialmente hacia su vecino, Damián.
+
+                        </p>
+                        <button class="card-btn" >Ver más</button>
+                    </div>
+                </div>
+
+                <div class="card"> <!-- Contenedor de tarjetas -->
+                    <img class="card-imagen" src="Img/Damian.png" alt="Damián">
+                    <div class="card-contenido">
+                        <h3> 💢 Damián</h3>
+                        <p> 
+                            Una fisura negra que absorbe el firmamento. Su existir es la prueba de un error, un lamento que se teje en el tiempo, sin paz ni conocimiento.
+                            Damián es el eco final de la resignación, la belleza trágica envuelta en destrucción. Y amarle, mi dulce, no es una opción, es la fatalidad que busca la redención.
+                        </p>
+                        <button class="card-btn" >Ver más</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-extra" id="frases"> <!-- Sección extra -->
+            <h2>Frases reconocidas</h2>
+
+            <div class="dato-curioso"> <!-- Dato curioso -->
+                <p>"Que tonta había sido esa niña, que oscuro había sido ese misterio, que amor tan enfermizo había sido aquel, una obsesión llamada Damián."</p>
+            </div>
+
+            <div class="dato-curioso"> <!-- Dato curioso -->
+            
+                <p>"El dolor y el miedo no desaparecen; se convierten en fuerza si aprendes a usarlos."</p>
+            </div>
+
+            <div class="dato-curioso"> <!-- Dato curioso -->
+            
+                <p>"Porque siempre has sido tú, Padme, siempre he sido solo tuyo desde la primera vez que tocaste a mi puerta"</p>
+            </div>
+
+            <div class="dato-curioso">
+                <p>"Tu oscuridad no me ahoga, me enseña a abrazar la mía."</p>
+
+            </div>
+        </section>
+
+
+        <section class="ubicacion" id="ubicacion"> <!-- Sección de ubicación -->
+            <h2> Ubicación</h2>
+
+            <div class="ubicacion-contenido"> <!-- Contenido de ubicación -->
+                <p class="descripcion-ubicacion">Asfil parece un pueblo detenido en el tiempo, donde las sombras se esconden detrás de cada calle y los susurros del bosque hablan solo a quienes se atreven a escuchar.
+                Allí, Damián camina entre la neblina, y Padme aprende que en ese lugar cada sombra tiene dueño… y cada corazón, un secreto.
+                </p>
+                <!--Incrustrar mapa google Maps (La profe explicara)-->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d15867.666424854933!2d-75.35557566563722!3d6.141903981768078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1763601393714!5m2!1ses-419!2sco"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+            </div>
+            
+
+            <div class="contacto" id="contacto"> <!-- Contenido de contacto -->
+                <small class="dato-ubicacion">📍 Dirección: Calle Principal #123, Colonia Centro, Ciudad</small>
+            
+                <small class="dato-ubicacion">📞 Contacto: +57 312 345 6789</small>
+                <small class="dato-ubicacion">📧 Email: info@mundocaza.com</small>
+            </div>
+
+        </section>
+    </main> <!-- Cerrar Contenedor principal -->
+    
+    <footer> <!-- Pie de página -->
+        <p><strong>© 2025 Mundo Damián</strong></p>
+        <p>Todos los derechos reservados | Are you ready for...</p>
+
+        <div class="redes-sociales"> <!-- Redes sociales -->
+            <a href="https://www.facebook.com/mundofloral" target="_blank"> <!-- Target "_blank" abre en una nueva pestaña-->
+                <i class="fa-brands fa-facebook"></i> <!-- Etiqueta i con classs de font Awase Icono-->
+            </a>
+            <a href="https://www.instagram.com/mundofloral" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.twitter.com/mundofloral" target="_blank">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="https://www.linkedin.com/company/mundofloral" target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+    </footer>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuHamburguesa = document.querySelector('.menu-hamburguesa');
+    const navegacion = document.querySelector('.navegacion');
+    
+    menuHamburguesa.addEventListener('click', function() {
+      this.classList.toggle('activo');
+      navegacion.classList.toggle('activo');
+    });
+    
+    // Cerrar menú al hacer clic en un enlace (en móviles)
+    const enlacesMenu = document.querySelectorAll('.navegacion a');
+    enlacesMenu.forEach(enlace => {
+      enlace.addEventListener('click', function() {
+        menuHamburguesa.classList.remove('activo');
+        navegacion.classList.remove('activo');
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
